@@ -1,0 +1,128 @@
+{
+  "title": "Skybound Rush",
+  "language": [
+    "en"
+  ],
+  "hook": "Race suspended tracks above clouds",
+  "game_overview": "Race sports cars, supercars, off-roaders, and motorcycles across 30 suspended sky tracks through five cloud worlds in four distinct modes.",
+  "artstyle": "cinematic",
+  "genre": "racing",
+  "winning_condition": "Activate all course checkpoints and cross the elevated finish gate to complete each level, record best times, and earn up to three performance stars.",
+  "losing_condition": "Falling below the cloud deck resets the vehicle to the active checkpoint or restarts the run; players can reset anytime via R or the reset button.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "landscape"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard"
+  ],
+  "score_options": {
+    "score_type": "time",
+    "score_order": "lower_is_better"
+  },
+  "low_end_device_support": false,
+  "mobile_playable": true,
+  "content_descriptors": [],
+  "controls": [
+    {
+      "input": "W / Up Arrow / Mobile Throttle",
+      "action": "Accelerate forward along the vehicle heading (-Z local forward)."
+    },
+    {
+      "input": "S / Down Arrow / Mobile Brake",
+      "action": "Brake smoothly and engage reverse gear once stopped."
+    },
+    {
+      "input": "A / D or Left / Right Arrows / Mobile Steer",
+      "action": "Steer front wheels and rotate vehicle heading left or right."
+    },
+    {
+      "input": "Spacebar / Mobile Handbrake",
+      "action": "Engage rear handbrake for tight cornering and drift control."
+    },
+    {
+      "input": "R / Mobile Reset",
+      "action": "Respawn the vehicle upright at the last activated checkpoint."
+    },
+    {
+      "input": "C / Camera Button",
+      "action": "Cycle between Chase, Hood/Bumper, Luxury Cockpit, and Cinematic cameras."
+    },
+    {
+      "input": "Right-Click Drag & Scroll Wheel",
+      "action": "360-degree free-look exterior inspection orbit, scroll zoom, and full in-cabin cockpit look."
+    },
+    {
+      "input": "V / T / Weather Button",
+      "action": "Cycle Daylight, Golden Sunset, Overcast, Rain Storm, and Dusk Night atmospheres in Aurelia Bay Metropolis."
+    },
+    {
+      "input": "Escape / Pause Button",
+      "action": "Pause gameplay and open the pause overlay."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Design Pillars",
+      "content": "1. Authentic Suspended Driving Feel: Responsive suspension travel, weight transfer, wheel spin, steering angle animation, and mid-air pitch/roll control. 2. Atmospheric Sky Vistas: Crisp sunlit cloud decks, distant mountain silhouettes, layered atmospheric fog, and detailed asphalt/steel road geometry. 3. Granular Mastery: 30 progressive courses across 5 worlds plus 4 original vehicle classes and 4 replayable modes.",
+      "summary": "High-altitude driving precision, realistic lighting, and tactile vehicle physics."
+    },
+    {
+      "title": "Core Loop",
+      "content": "Choose Career, Time Trial, Free Drive, or Vehicle Challenges -> Select an original Sports Car, Supercar, Off-Roader, or Motorcycle in the Garage -> Launch onto a suspended course -> Navigate ramps, moving platforms, curves, banked turns, and loops while hitting checkpoints -> Cross the finish gate to record best time, earn 1-3 stars, and unlock subsequent levels and worlds.",
+      "summary": "Select mode and vehicle, conquer aerial courses, beat par times, and unlock worlds."
+    },
+    {
+      "title": "Core Mechanics",
+      "content": "1. Four Vehicle Archetypes (Sports Coupe, Supercar, Off-Roader, Motorcycle) with PBR clearcoat reflections, luxury interactive cockpit, working rain wipers, license plates, customizable upgrades, mechanical/visual damage, and multi-layered Web Audio engine/road/collision synthesis. 2. 30 Career & Time Trial sky tracks across 5 worlds. 3. Open-World Aurelia Bay Metropolis: 7 architectural districts with dark wet-asphalt & wet-footpath PBR puddle reflections, dense articulated pedestrian crowds (walking groups, storefront chatters, phone users, crosswalk discipline), 10 active bus stops with seated/standing commuters, scheduled multi-part City Transit Buses pulling in to open doors and board/drop off riders, heavy multi-lane AI traffic (sedans, coupes, SUVs, yellow taxis, vans, port trucks) strictly lane-locked with two-way collision damage, and 5 dynamic weather/time-of-day presets.",
+      "summary": "Vehicle classes, two-way damage, 30 sky tracks, and living Open-World Metropolis with buses and dense crowds."
+    },
+    {
+      "title": "3D Camera & Movement Alignment",
+      "content": "3D Coordinate System: Standard Three.js space (+Y up, +X right, -Z forward). Vehicle Movement: Heading-based vehicle dynamics where W/S drives along the vehicle's -Z forward axis and A/D rotates yaw steering smoothly with speed-dependent turn curves, lateral tire grip, suspension spring-damping via raycast/collider ground detection, and airborne attitude control. Camera Perspective: Collision-aware third-person chase camera tracking behind the vehicle's heading with speed-reactive FOV, subtle cornering sway, jump vertical lag, camera reset, and an optional Cinematic Camera toggle.",
+      "summary": "Three.js right-handed space with dynamic third-person chase and cinematic cameras."
+    },
+    {
+      "title": "3D Scene & Environment Structure",
+      "content": "3D Scene Separation: Crisp metallic/painted vehicles and high-contrast asphalt, concrete, and brushed-steel roadways stand out cleanly against warm sunlit skies, distant alpine mountain peaks, and layered rolling cloud formations beneath the tracks. High-intensity physically based lighting uses strong sunlight directional shadows, sky/ground hemisphere fill, and distance fog per world theme (Golden Dawn, Cumulus Noon, Sunset Ridge, Twilight Storm, High Orbit). Hazard & Interactive Affordance: Boost pads glow cyan, checkpoints shift from amber to emerald on activation, and finish gates feature checkered light arches. UI & HUD Overlay Integration: Speedometer, timer, level/checkpoint counters, progress bar, and buttons sit cleanly in safe-zone peripheral HUD bars.",
+      "summary": "Sunlit alpine skyscape with dense volumetric-style cloud layers and detailed roadways."
+    },
+    {
+      "title": "Track Worlds & Progression",
+      "content": "World 1 - Sky Training (6 levels): Wide elevated highways, gentle curves, launch ramps, and introductory checkpoints. World 2 - Cloud Circuit (6 levels): Narrower skyways, curved suspension bridges, long ramp jumps, and moving platforms. World 3 - Extreme Heights (6 levels): Steep inclines, twin-cable bridges, S-curves, and dramatic elevation drops. World 4 - Gravity Rush (6 levels): Full vertical loops, steep banked turns, corkscrew twists, and staggered moving decks. World 5 - Ultimate Sky (6 levels): Multi-stage technical combinations, high-speed precision gauntlets, and the Grand Championship sky finale. Every level guarantees physically connected geometry and completable gaps.",
+      "summary": "30 connected, playable levels divided into 5 thematic worlds of 6 tracks each."
+    },
+    {
+      "title": "Fairness Tools",
+      "content": "Next-checkpoint directional beacons, glowing edge guard strips on narrow bridges, clear landing sightlines on ramps, instant R-key or button checkpoint respawn, and local save persistence for unlocked levels, stars, and personal best times.",
+      "summary": "Drop indicators, checkpoint arrows, and instant reset support."
+    },
+    {
+      "title": "Juice & Game Feel",
+      "content": "Anticipation Juice: Speed-scaled FOV expansion, subtle suspension squat under throttle, and brake light flares. State Change Juice: Tire smoke/skid trails during handbrake drifts, turbo boost streaks, motorcycle lean angles, and dynamic Web Audio engine RPM synthesis layered over original electronic racing music. Impact Juice: Suspension compression thuds on landing, chassis sparks/camera shake on barrier scrapes, and celebratory fanfare with confetti burst at the finish gate.",
+      "summary": "Anticipation, state-change, and impact feedback across visuals and Web Audio."
+    },
+    {
+      "title": "Social Mechanics & Audience",
+      "content": "Designed for arcade and sim-lite racing fans seeking tight time-trial mastery, star collection, and competitive score submission via the platform SDK.",
+      "summary": "Single-player skill racing with time trials and global leaderboard integration."
+    },
+    {
+      "title": "Accessibility",
+      "content": "Distinctive high-contrast typography, separate Music and SFX volume sliders, adjustable camera mode, forgiving checkpoint respawns, and seamless keyboard, mouse/touch, and gamepad support.",
+      "summary": "Clear HUD typography, camera reset, separate audio sliders, and multi-input support."
+    },
+    {
+      "title": "Structural Integrity",
+      "content": "Loading Screen -> Main Menu (Play, Vehicle Garage, Level Selection, Game Modes, Settings) -> 3D Gameplay HUD -> Pause Overlay / Level Complete Summary (Completion Time, Stars, Best Time, Retry, Next Level). Progress, best times, stars, selected vehicle, and audio settings persist locally.",
+      "summary": "Cohesive menu flow with local save persistence and loading transitions."
+    },
+    {
+      "title": "Virtual Touch Controls Implementation",
+      "content": "Conditionally render virtual touch controls ONLY when mobile is detected via useIsMobile(). Position left/right steering buttons on the bottom-left and throttle, brake/reverse, handbrake, and reset buttons on the bottom-right in landscape layout. Apply touch-none and pointer-events-auto strictly to individual <button> elements (never full-width parent containers) and wire onPointerDown, onPointerUp, onPointerLeave, and onPointerCancel on every button to prevent stuck inputs.",
+      "summary": "Responsive landscape mobile controls with safe pointer handling."
+    }
+  ]
+}

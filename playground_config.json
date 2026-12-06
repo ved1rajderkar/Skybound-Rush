@@ -1,0 +1,86 @@
+{
+  "schema": [
+    {
+      "name": "fov",
+      "type": "number",
+      "label": "Field of View",
+      "default": 66,
+      "min": 50,
+      "max": 95,
+      "step": 2
+    },
+    {
+      "name": "cameraY",
+      "type": "number",
+      "label": "Chase Camera Height",
+      "default": 3.4,
+      "min": 2,
+      "max": 8,
+      "step": 0.2
+    },
+    {
+      "name": "cameraZ",
+      "type": "number",
+      "label": "Chase Camera Distance",
+      "default": 7.8,
+      "min": 4,
+      "max": 14,
+      "step": 0.5
+    },
+    {
+      "name": "gravity",
+      "type": "number",
+      "label": "Gravity",
+      "default": -20,
+      "min": -32,
+      "max": -10,
+      "step": 1
+    },
+    {
+      "name": "boostMultiplier",
+      "type": "number",
+      "label": "Boost Pad Multiplier",
+      "default": 1.38,
+      "min": 1.1,
+      "max": 1.8,
+      "step": 0.05
+    },
+    {
+      "name": "airControlTorque",
+      "type": "number",
+      "label": "Air Attitude Control",
+      "default": 2.2,
+      "min": 0.5,
+      "max": 4.5,
+      "step": 0.2
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Default Music Volume",
+      "default": 0.28,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "name": "defaultSfxVolume",
+      "type": "number",
+      "label": "Default SFX Volume",
+      "default": 0.65,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "values": {
+    "fov": 66,
+    "cameraY": 3.4,
+    "cameraZ": 7.8,
+    "gravity": -20,
+    "boostMultiplier": 1.38,
+    "airControlTorque": 2.2,
+    "defaultMusicVolume": 0.28,
+    "defaultSfxVolume": 0.65
+  }
+}
