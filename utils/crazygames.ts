@@ -47,16 +47,34 @@ function getSdk(): CrazyGamesSdkV3 | undefined {
   return window.CrazyGames?.SDK;
 }
 
-/** True when running inside CrazyGames portal or with the CrazyGames SDK loaded. */
+function matchesCrazyGamesOrigin(value: string): boolean {
+  const lower = value.toLowerCase();
+  return (
+    lower.includes('crazygames.com') ||
+    lower.includes('crazygames.io') ||
+    lower.includes('crazygames.dev')
+  );
+}
+
+/** True when running inside CrazyGames portal/preview or with the CrazyGames SDK loaded. */
 export function isCrazyGamesEnvironment(): boolean {
   if (typeof window === 'undefined') return false;
-  const host = window.location.hostname.toLowerCase();
-  return (
-    Boolean(getSdk()) ||
-    host === 'crazygames.com' ||
-    host.endsWith('.crazygames.com') ||
-    host.endsWith('.crazygames.io')
-  );
+  if (getSdk()) return true;
+  if (matchesCrazyGamesOrigin(window.location.hostname)) return true;
+  if (typeof document !== 'undefined' && matchesCrazyGamesOrigin(document.referrer || '')) {
+    return true;
+  }
+  try {
+    const ancestors = window.location.ancestorOrigins;
+    if (ancestors) {
+      for (let i = 0; i < ancestors.length; i++) {
+        if (matchesCrazyGamesOrigin(ancestors[i])) return true;
+      }
+    }
+  } catch {
+    // ignore cross-origin restrictions
+  }
+  return false;
 }
 
 /** Initializes CrazyGames SDK v3 once and syncs queued loading signals. */
